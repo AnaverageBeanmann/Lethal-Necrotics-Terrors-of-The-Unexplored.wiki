@@ -111,7 +111,35 @@ Bulldozers are also big MilZombs, but are more angry.
 Tanks are big zombies in massive suits of armor.
 
 - Health: 1500 (Undying)
-- Damage: 25,30 (Dangerous)
+- Damage: 25-30 (Dangerous)
 - Strain: Walker
 
 - They're considered a Giant Zombie, which means they require even more force than Big Zombies to cause larger stumbles/knock-backs, and also means they have a ground shake attack.
+- They're completely covered in protective armor.
+- This zombie can sometimes drop ammo on death.
+---------------------------
+<= Detonator =>
+
+Detonators take a more explosive approach to dealing with enemies.
+
+- Health: 125 (Above-Average)
+- Damage: 125 Max (Lethal)
+- Strain: Infected
+
+- Their suits protect them greatly from explosions and slightly against fire, but provide no protection from bullets.
+- The face plate is breakable, and can stop a bullet if it's weak enough.
+- Shooting the bomb enough will cause it to prematurely explode.
+- This zombie attacks by blowing itself up.
+--------------------------
+<= Bulk Detonator =>
+
+Bulk Detonators take a *way* more explosive approach to dealing with enemies.
+
+- Health: 1500 (Above-Average)
+- Damage: 750 Max (Lethal)
+
+- They're considered a Giant Zombie, which means they require even more force than Big Zombies to cause larger stumbles/knock-backs.
+- Their suits protect them greatly from explosions and slightly against fire, but provide no protection from bullets.
+- The face plate is breakable, and can stop a bullet or two if it's weak enough.
+- Shooting the bomb enough will cause it to prematurely explode.
+- This zombie attacks by blowing itself up.
