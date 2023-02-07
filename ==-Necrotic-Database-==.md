@@ -1,0 +1,1 @@
+Welcome to the Morti Research Facility Necrotic Database. Have a *very* safe day.
