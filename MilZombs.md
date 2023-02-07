@@ -117,6 +117,8 @@ Tanks are big zombies in massive suits of armor.
 
 - They're considered a Giant Zombie, which means they require even more force than Big Zombies to cause larger stumbles/knock-backs, and also means they have a ground shake attack.
 - They're completely covered in protective armor.
+- This zombie cannot normally spawn as a Runner or Rusher.
+- This zombie cannot use moving attacks.
 - This zombie can sometimes drop ammo on death.
 ---------------------------
 <= Detonator =>
@@ -131,6 +133,7 @@ Detonators take a more explosive approach to dealing with enemies.
 - The face plate is breakable, and can stop a bullet if it's weak enough.
 - Shooting the bomb enough will cause it to prematurely explode.
 - This zombie attacks by blowing itself up.
+- This zombie cannot normally spawn as a Super Sprinter or Rusher.
 --------------------------
 <= Bulk Detonator =>
 
@@ -144,3 +147,4 @@ Bulk Detonators take a *way* more explosive approach to dealing with enemies.
 - The face plate is breakable, and can stop a bullet or two if it's weak enough.
 - Shooting the bomb enough will cause it to prematurely explode.
 - This zombie attacks by blowing itself up.
+- This zombie cannot normally spawn as a Runner or Rusher.
