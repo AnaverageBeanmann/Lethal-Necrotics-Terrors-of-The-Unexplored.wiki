@@ -104,6 +104,7 @@ Bulldozers are also big MilZombs, but are more angry.
 
 - They're considered a Big Zombie, which require more force than normal to cause larger stumbles/knock-backs.
 - They have a vest which provides decent protection, but no helmet.
+- This zombie can spawn with Flak Armor, which provides protection against explosions and light limb protection.
 - This zombie can sometimes drop ammo on death.
 ---------------------------
 <= Tank =>
